@@ -1,0 +1,36 @@
+# Publishes the pages of site/ on GitHub Pages: https://citelibreorg.github.io/doc/
+# Settings > Pages > Source of the repository must be "GitHub Actions".
+name: GitHub Pages
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - site/**
+      - .github/workflows/pages.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# one publication at a time, the running one is not cancelled
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -4,6 +4,8 @@ Step by step help, in French, for the users of the CiteLibre services (appointme
 
 It is a separate container, served on `/aide/` next to the applications: each city chooses to deploy it or not, and the applications do not depend on it.
 
+It is also published on https://citelibreorg.github.io/doc/, at each change of `site/` on `main` (`.github/workflows/pages.yml`).
+
 == Scripts
 
 [cols="1,2"]
