@@ -1,0 +1,47 @@
+= CiteLibre user documentation
+
+Step by step help, in French, for the users of the CiteLibre services (appointments, reports, online forms) and for the agents. The technical documentation is in the https://github.com/citelibreorg/packaging[packaging] repository.
+
+It is a separate container, served on `/aide/` next to the applications: each city chooses to deploy it or not, and the applications do not depend on it.
+
+== Scripts
+
+[cols="1,2"]
+|===
+| Script | What it does
+
+| `./scripts/preview.sh`
+| shows the pages of this folder on http://localhost:8097/aide/, a changed page only needs a reload (`PORT` to change the port)
+
+| `./scripts/build.sh`
+| builds the image `citelibre/doc`, with the version of the `VERSION` file
+
+| `./scripts/deploy-demo.sh`
+| adds the documentation to a running https://github.com/citelibreorg/demo[demo]: http://localhost/aide/, with a card on its portal
+
+| `./scripts/undeploy-demo.sh`
+| removes it from the demo
+
+| `./scripts/deploy-k8s.sh`
+| deploys it on the current Kubernetes context, on the path `/aide` of the ingress
+
+| `./scripts/undeploy-k8s.sh`
+| removes it from the cluster
+|===
+
+The Kubernetes scripts read `NAMESPACE` (`citelibre`), `INGRESS_CLASS` (`nginx`) and `CITELIBRE_DOC_IMAGE` (`citelibre/doc:<VERSION>`). The namespace must exist, and the cluster must be able to pull the image:
+
+[source,bash]
+----
+CITELIBRE_DOC_IMAGE=registry.example.org/citelibre/doc:1.0.0 ./scripts/deploy-k8s.sh
+----
+
+== Changing the content
+
+Plain HTML pages in `site/`, no build step. The header and the footer are repeated in each page. `guide.css` uses the colors and the font of the CiteLibre theme. Nothing is loaded from another site, the Content-Security-Policy of `nginx.conf` forbids it.
+
+The pictures are taken on the demo, with fictitious people. Take them again when the screens or the theme change.
+
+== License
+
+BSD 2-Clause, see `LICENSE`. The Montserrat font is under the SIL Open Font License 1.1.

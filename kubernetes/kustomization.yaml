@@ -1,0 +1,10 @@
+# Applied by scripts/deploy-k8s.sh, which sets the namespace, the image and the ingress class.
+resources:
+  - deployment.yaml
+  - service.yaml
+  - ingress.yaml
+labels:
+  - pairs:
+      app.kubernetes.io/name: citelibre-doc
+      app.kubernetes.io/part-of: citelibre
+    includeSelectors: true

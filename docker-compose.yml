@@ -1,0 +1,18 @@
+# The documentation next to the CiteLibre demo (https://github.com/citelibreorg/demo): the httpd of
+# the demo serves it on http://localhost/aide/. Started by scripts/deploy-demo.sh.
+name: citelibre-doc
+services:
+
+  doc:
+    container_name: citelibre-doc
+    image: ${CITELIBRE_DOC_IMAGE:?use scripts/deploy-demo.sh}
+    read_only: true
+    tmpfs:
+      - /tmp
+    restart: unless-stopped
+    networks:
+      - citelibre-network
+
+networks:
+  citelibre-network:
+    external: true
