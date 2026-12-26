@@ -28,9 +28,10 @@ img { max-width: 100%; height: auto; }
 .top .logo-dark { display: none; }
 @media (prefers-color-scheme: dark) { :root:not([data-mode=light]) .top .logo-dark { display: block; } :root:not([data-mode=light]) .top .logo-light { display: none; } }
 :root[data-mode=dark] .top .logo-dark { display: block; } :root[data-mode=dark] .top .logo-light { display: none; }
-.top .mode { margin-inline-start: auto; color: var(--soft); font-size: .95rem; }
-.top .mode select { font: inherit; font-weight: 600; color: var(--title); background: var(--page); border: 1px solid var(--soft); border-radius: 6px; padding: .35rem .5rem; }
-.top .mode select:focus-visible { outline: 3px solid var(--mark); outline-offset: 2px; }
+.top .mode { margin-inline-start: auto; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; color: var(--title); background: none; border: 1px solid transparent; border-radius: 50%; cursor: pointer; }
+.top .mode:hover { background: var(--band); border-color: var(--line); }
+.top .mode:focus-visible { outline: 3px solid var(--mark); outline-offset: 2px; }
+.top .mode svg { width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .top nav { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
 .top nav a { color: var(--soft); text-decoration: none; font-weight: 600; padding-block: .4rem; border-bottom: 3px solid transparent; }
 .top nav a:hover { color: var(--title); }
