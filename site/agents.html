@@ -6,6 +6,7 @@
 <title>Espace agent - Aide CiteLibre</title>
 <meta name="description" content="Rendez-vous, signalements, démarches : les gestes de tous les jours dans l'espace réservé aux agents.">
 <link rel="icon" href="images/favicon-citelibre.svg">
+<script src="mode.js"></script>
 <link rel="stylesheet" href="guide.css">
 </head>
 <body>
@@ -18,6 +19,7 @@
 <a href="rendezvous.html">Rendez-vous</a>
 <a href="participez.html">Signalements</a>
 <a href="serviceez.html">Démarches</a>
+<a href="compte.html">Compte</a>
 <a href="agents.html" aria-current=page>Espace agent</a>
 </nav>
 </div></div>
@@ -36,7 +38,7 @@
 <h2>Gérer les rendez-vous</h2>
 <ol class="steps">
 <li><div><h3>Ouvrez le bon planning</h3>
-<p>Dans « Rendez-vous », chaque motif a sa ligne. Cliquez sur son nom : son planning s'ouvre.</p></div>
+<p>Dans « Rendez-vous », chaque motif a sa ligne. Cliquez sur son nom : son planning s'ouvre.</p></div>
 <a class="shot" href="images/ag-3-formulaires.webp"><img src="images/ag-3-formulaires.webp" width="1200" height="430" loading="lazy" alt="Liste des motifs de rendez-vous côté agent"></a></li>
 <li><div><h3>Regardez la semaine</h3>
 <p>Le calendrier montre, pour chaque horaire, les places prises et les places ouvertes. Le « + » permet d'ajouter un rendez-vous pour une personne au guichet ou au téléphone.</p><p>« Vue jour » affiche une seule journée.</p></div>
@@ -105,19 +107,19 @@
 <p>Cette partie est pour l'administrateur. Un agent ne crée pas son compte lui-même.</p>
 <ol class="steps">
 <li><div><h3>Ajoutez l'agent</h3>
-<p>Ouvrez l'administration de Keycloak et choisissez « Back Office » dans « Manage realms ». Dans « Users », ajoutez un utilisateur. Mettez l'adresse mail professionnelle dans « Username » et dans « Email », puis le prénom et le nom.</p></div>
+<p>Ouvrez l'administration de Keycloak et choisissez « Back Office » dans « Manage realms ». Dans « Users », ajoutez un utilisateur. Mettez l'adresse mail professionnelle dans « Username » et dans « Email », puis le prénom et le nom.</p></div>
 </li>
 <li><div><h3>Envoyez l'invitation</h3>
-<p>Dans l'onglet « Credentials » du compte, cliquez sur « Credential Reset ». Choisissez « Update Password », puis « Send Email ». L'agent reçoit un lien pour choisir son mot de passe.</p></div>
+<p>Dans l'onglet « Credentials » du compte, cliquez sur « Credential Reset ». Choisissez « Update Password », puis « Send Email ». L'agent reçoit un lien pour choisir son mot de passe.</p></div>
 <a class="shot" href="images/ag-13-invitation.webp"><img src="images/ag-13-invitation.webp" width="900" height="300" loading="lazy" alt="Fenêtre d'envoi de l'invitation, avec l'action à choisir et la durée de validité du lien"></a></li>
 <li><div><h3>L'agent se connecte une première fois</h3>
-<p>Son compte est alors créé dans l'application, sans aucun droit : il ne voit pas encore de menu.</p></div>
+<p>Son compte est alors créé dans l'application, sans aucun droit : il ne voit pas encore de menu.</p></div>
 </li>
 <li><div><h3>Donnez les droits et les rôles</h3>
-<p>Dans « Gestion des utilisateurs », cliquez sur les trois points au bout de la ligne de l'agent, puis sur « Droits » et sur « Rôles ». Cochez ce dont il a besoin et validez.</p><p>Les droits sont propres à chaque application : recommencez les étapes 3 et 4 dans chacune de celles qu'il utilise.</p></div>
+<p>Dans « Gestion des utilisateurs », cliquez sur les trois points au bout de la ligne de l'agent, puis sur « Droits » et sur « Rôles ». Cochez ce dont il a besoin et validez.</p><p>Les droits sont propres à chaque application : recommencez les étapes 3 et 4 dans chacune de celles qu'il utilise.</p></div>
 <a class="shot" href="images/ag-14-droits.webp"><img src="images/ag-14-droits.webp" width="1200" height="520" loading="lazy" alt="Liste des utilisateurs, menu Actions ouvert avec Droits, Rôles et Groupes de travail"></a></li>
 </ol>
-<p>Quand un agent quitte la ville, désactivez son compte dans Keycloak avec le bouton « Enabled » : il ne peut plus se connecter à aucune application.</p>
+<p>Quand un agent quitte la ville, désactivez son compte dans Keycloak avec le bouton « Enabled » : il ne peut plus se connecter à aucune application.</p>
 </section>
 </div></main>
 <footer><div class="wrap">Les images viennent d'un site de démonstration : les démarches, les textes et les couleurs peuvent être différents dans votre ville.</div></footer>
