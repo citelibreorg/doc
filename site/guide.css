@@ -64,6 +64,11 @@ p, li, dd { max-width: 40em; }
 .steps > li > div > :last-child { margin-bottom: 0; }
 .steps a.shot { display: block; }
 .shot img { display: block; border: 1px solid var(--line); border-radius: 8px; }
+.steps.wide > li { grid-template-columns: 2.5rem minmax(0, 1fr); }
+code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .9em; overflow-wrap: anywhere; }
+pre { margin: 1rem 0; padding: 1rem 1.25rem; max-width: 46em; overflow-x: auto; line-height: 1.55; background: var(--note); border: 1px solid var(--line); border-radius: 8px; }
+pre code { overflow-wrap: normal; }
+pre:focus-visible { outline: 3px solid var(--mark); outline-offset: 2px; }
 .note { margin: 1.5rem 0; padding: 1rem 1.25rem; background: var(--note); border-inline-start: 4px solid var(--mark); max-width: 42em; }
 .note > :first-child { margin-top: 0; } .note > :last-child { margin-bottom: 0; }
 

@@ -1,6 +1,6 @@
 = CiteLibre user documentation
 
-Step by step help, in French, for the users of the CiteLibre services (appointments, reports, online forms) and for the agents. The technical documentation is in the https://github.com/citelibreorg/packaging[packaging] repository.
+Step by step help, in French, for the users of the CiteLibre services (appointments, reports, online forms) and for the agents. One page, `site/exploitation.html`, is for the IT team: deploy CiteLibre on Kubernetes, passwords, backup, update. The rest of the technical documentation is in the https://github.com/citelibreorg/packaging[packaging] and https://github.com/citelibreorg/ops[ops] repositories.
 
 It is a separate container, served on `/aide/` next to the applications: each city chooses to deploy it or not, and the applications do not depend on it.
 
@@ -41,6 +41,8 @@ CITELIBRE_DOC_IMAGE=registry.example.org/citelibre/doc:1.0.0 ./scripts/deploy-k8
 == Changing the content
 
 Plain HTML pages in `site/`, no build step. The header and the footer are repeated in each page. `guide.css` uses the colors and the font of the CiteLibre theme. `mode.js` adds the sun / moon button (system mode by default) and shares the choice of the applications when the documentation is on the same address; without JavaScript the pages follow the device. Nothing is loaded from another site, the Content-Security-Policy of `nginx.conf` forbids it.
+
+`exploitation.html` follows the `ops` repository: check its commands when the deployment changes.
 
 The pictures are taken on the demo, with fictitious people. Take them again when the screens or the theme change.
 
