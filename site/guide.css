@@ -28,7 +28,11 @@ img { max-width: 100%; height: auto; }
 .top .logo-dark { display: none; }
 @media (prefers-color-scheme: dark) { :root:not([data-mode=light]) .top .logo-dark { display: block; } :root:not([data-mode=light]) .top .logo-light { display: none; } }
 :root[data-mode=dark] .top .logo-dark { display: block; } :root[data-mode=dark] .top .logo-light { display: none; }
-.top .mode { margin-inline-start: auto; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; color: var(--title); background: none; border: 1px solid transparent; border-radius: 50%; cursor: pointer; }
+.top .tools { margin-inline-start: auto; display: flex; align-items: center; gap: .25rem; }
+.top .lang { display: grid; place-items: center; min-width: 2.75rem; height: 2.75rem; color: var(--title); font-weight: 700; text-decoration: none; border: 1px solid transparent; border-radius: 50%; }
+.top .lang:hover { background: var(--band); border-color: var(--line); }
+.top .lang:focus-visible { outline-offset: 2px; border-radius: 50%; }
+.top .mode { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; color: var(--title); background: none; border: 1px solid transparent; border-radius: 50%; cursor: pointer; }
 .top .mode:hover { background: var(--band); border-color: var(--line); }
 .top .mode:focus-visible { outline: 3px solid var(--mark); outline-offset: 2px; }
 .top .mode svg { width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
@@ -85,10 +89,11 @@ th { color: var(--title); }
 footer { border-top: 1px solid var(--line); color: var(--soft); font-size: .95rem; }
 footer .wrap { padding-block: 1.5rem; }
 
+/* the menu goes under the logo before the buttons are pushed to a second line */
+@media (max-width: 68rem) { .top nav { order: 1; width: 100%; } }
 @media (max-width: 50rem) {
-	.top nav { order: 1; width: 100%; }
 	.band::after { width: 14rem; opacity: .2; }
 	.steps > li { grid-template-columns: 2.5rem minmax(0, 1fr); row-gap: 1rem; }
 	.steps .shot { grid-column: 1 / -1; }
 }
-@media print { .top nav, .top .mode, .band::after, .skip { display: none; } .steps > li { break-inside: avoid; } }
+@media print { .top nav, .top .tools, .band::after, .skip { display: none; } .steps > li { break-inside: avoid; } }

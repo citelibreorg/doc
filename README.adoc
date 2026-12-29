@@ -1,6 +1,6 @@
 = CiteLibre user documentation
 
-Step by step help, in French, for the users of the CiteLibre services (appointments, reports, online forms) and for the agents. One page, `site/exploitation.html`, is for the IT team: deploy CiteLibre on Kubernetes, passwords, backup, update, monitoring and its dashboards. The rest of the technical documentation is in the https://github.com/citelibreorg/packaging[packaging] and https://github.com/citelibreorg/ops[ops] repositories.
+Step by step help, in French and in English, for the users of the CiteLibre services (appointments, reports, online forms) and for the agents. One page, `site/exploitation.html`, is for the IT team: deploy CiteLibre on Kubernetes, passwords, backup, update, monitoring and its dashboards. The rest of the technical documentation is in the https://github.com/citelibreorg/packaging[packaging] and https://github.com/citelibreorg/ops[ops] repositories.
 
 It is a separate container, served on `/aide/` next to the applications: each city chooses to deploy it or not, and the applications do not depend on it.
 
@@ -40,11 +40,15 @@ CITELIBRE_DOC_IMAGE=registry.example.org/citelibre/doc:1.0.0 ./scripts/deploy-k8
 
 == Changing the content
 
-Plain HTML pages in `site/`, no build step. The header and the footer are repeated in each page. `guide.css` uses the colors and the font of the CiteLibre theme. `mode.js` adds the sun / moon button (system mode by default) and shares the choice of the applications when the documentation is on the same address; without JavaScript the pages follow the device. Nothing is loaded from another site, the Content-Security-Policy of `nginx.conf` forbids it.
+Plain HTML pages, no build step: French in `site/`, English in `site/en/`. The header and the footer are repeated in each page. `guide.css` uses the colors and the font of the CiteLibre theme. `mode.js` adds the sun / moon button (system mode by default) and shares the choice of the applications when the documentation is on the same address; without JavaScript the pages follow the device. The FR / EN button next to it is a plain link to the same page in the other language, `mode.js` only keeps the section being read. Nothing is loaded from another site, the Content-Security-Policy of `nginx.conf` forbids it.
+
+Both languages have the same file names and the same section ids (`id` attributes, in French): the language button and the links from other sites depend on it. Change both versions together, and add the button and the two `alternate` links to a new page.
+
+The labels quoted in the English pages are those of the applications in English. The names given by the city (services, actions, emails) are translated for the pictures only.
 
 `exploitation.html` follows the `ops` repository: check its commands when the deployment changes.
 
-The pictures are taken on the demo, with fictitious people. Take them again when the screens or the theme change.
+The pictures are taken on the demo, with fictitious people, in `site/images/` and `site/en/images/` (same names). For the English ones, use a browser in English, set the language of the back office account to English, and translate the demo data in a copy of the demo. Take them again when the screens or the theme change.
 
 == License
 
