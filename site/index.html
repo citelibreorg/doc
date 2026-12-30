@@ -10,64 +10,106 @@
 <link rel="alternate" hreflang="en" href="en/index.html">
 <script src="mode.js"></script>
 <link rel="stylesheet" href="guide.css">
+<script src="nav.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<header>
-<div class="top"><div class="wrap">
+<header class="top"><div class="wrap">
 <a href="index.html"><img class="logo-light" src="images/logo-pack-dark.min.svg" alt="CiteLibre, accueil de l'aide"><img class="logo-dark" src="images/logo-pack-light.min.svg" alt="CiteLibre, accueil de l'aide"></a>
 <nav aria-label="Pages de l'aide">
-<a href="index.html" aria-current=page>Accueil</a>
+<a href="index.html" aria-current="page">Accueil</a>
 <a href="rendezvous.html">Rendez-vous</a>
 <a href="participez.html">Signalements</a>
 <a href="serviceez.html">Démarches</a>
 <a href="compte.html">Compte</a>
 <a href="agents.html">Espace agent</a>
 </nav>
-<div class="tools"><a class="lang" href="en/index.html" hreflang="en" lang="en" title="Read this page in English">EN</a></div>
-</div></div>
-<div class="band"><div class="wrap">
-<h1>Que voulez-vous faire ?</h1>
+<div class="tools"><div class="switch" role="group" aria-label="Langue"><span aria-current="true">FR</span><a class="lang" href="en/index.html" hreflang="en" lang="en" title="Read this page in English">EN</a></div></div>
+</div></header>
+<main id="contenu">
+<div class="hero"><div class="wrap">
+<div>
+<h1>Que <span class="nb">voulez-vous</span> faire ?</h1>
 <p>Cette aide explique, pas à pas, comment utiliser les services en ligne de votre ville.</p>
+<ul class="who"><li><a href="#habitant">Je suis habitant</a></li><li><a href="#agent">Je suis agent</a></li><li><a href="#technique">J'installe CiteLibre</a></li></ul>
+</div>
+<div class="city">
+<svg viewBox="0 0 875.07 744" aria-hidden="true">
+<use href="images/ville.svg#ville-sol"/>
+<a class="in-hall" href="rendezvous.html" tabindex="-1"><use href="images/ville.svg#ville-mairie"/></a>
+<use class="lamps" href="images/ville.svg#ville-lampes"/>
+<a class="in-home" href="compte.html" tabindex="-1"><use href="images/ville.svg#ville-maisons"/></a>
+<a class="in-desk" href="serviceez.html" tabindex="-1"><use href="images/ville.svg#ville-guichet"/></a>
+<use class="bus" href="images/ville.svg#ville-bus"/>
+<a class="in-street" href="participez.html" tabindex="-1"><use href="images/ville.svg#ville-rue"/></a>
+</svg>
+<nav aria-label="Les services dans la ville"><a class="at-hall" href="rendezvous.html">Rendez-vous</a><a class="at-street rue" href="participez.html">Signalements</a><a class="at-desk form" href="serviceez.html">Démarches</a><a class="at-home home" href="compte.html">Compte</a></nav>
+</div>
 </div></div>
-</header>
-<main id="contenu"><div class="wrap">
-<div class="tasks">
-<section>
+<div class="wrap places">
+<section id="habitant">
 <h2>Vous êtes habitant</h2>
-<ul>
+<div class="pair">
+<div class="tile">
+<div><h3>Rendez-vous</h3>
+<ul class="links">
 <li><a href="rendezvous.html#prendre">Prendre un rendez-vous</a></li>
 <li><a href="rendezvous.html#annuler">Annuler ou changer un rendez-vous</a></li>
+</ul></div>
+<svg viewBox="0 0 376.26 451" aria-hidden="true"><use href="images/ville.svg#mairie"/></svg>
+</div>
+<div class="tile rue">
+<div><h3>Signalements</h3>
+<ul class="links">
 <li><a href="participez.html#signaler">Signaler un problème dans la rue</a></li>
+</ul></div>
+<svg viewBox="0 0 376.26 269.2" aria-hidden="true"><use href="images/ville.svg#rue"/></svg>
+</div>
+<div class="tile form">
+<div><h3>Démarches</h3>
+<ul class="links">
 <li><a href="serviceez.html#demarche">Faire une démarche en ligne</a></li>
-<li><a href="compte.html#creer">Créer un compte</a></li>
+</ul></div>
+<svg viewBox="0 0 376.26 356" aria-hidden="true"><use href="images/ville.svg#guichet"/></svg>
+</div>
+<div class="tile home">
+<div><h3>Compte</h3>
+<ul class="links">
 <li><a href="compte.html#connecter">Se connecter à son compte</a></li>
-<li><a href="affichage.html#affichage">Passer en mode clair ou sombre</a></li>
-<li><a href="affichage.html#langue">Changer de langue</a></li>
-</ul>
+<li><a href="compte.html#creer">Créer un compte</a></li>
+<li><a href="compte.html#oublie">Retrouver son mot de passe</a></li>
+</ul></div>
+<svg viewBox="0 0 376.26 311" aria-hidden="true"><use href="images/ville.svg#maisons"/></svg>
+</div>
+</div>
+<p class="also">Pour lire plus facilement : <a href="affichage.html#affichage">passer en mode clair ou sombre</a> ou <a href="affichage.html#langue">changer de langue</a>.</p>
 </section>
-<section style="margin-top:0">
-<h2>Vous êtes agent de la ville</h2>
-<ul>
+<div class="pair" style="margin-top:8rem">
+<section id="agent" class="tile tall staff" style="margin-top:0">
+<svg viewBox="0 0 376.26 354.4" aria-hidden="true"><use href="images/ville.svg#bureau"/></svg>
+<div><h2>Vous êtes agent de la ville</h2>
+<ul class="links">
 <li><a href="agents.html#rendezvous">Gérer les rendez-vous de la journée</a></li>
 <li><a href="agents.html#signalements">Traiter un signalement</a></li>
 <li><a href="agents.html#demarche">Créer une démarche en ligne</a></li>
 <li><a href="agents.html#statistiques">Suivre les statistiques</a></li>
 <li><a href="agents.html#creer-agent">Créer le compte d'un agent</a></li>
-</ul>
+</ul></div>
 </section>
-<section style="margin-top:0">
-<h2>Vous installez CiteLibre</h2>
-<ul>
+<section id="technique" class="tile tall tech" style="margin-top:0">
+<svg viewBox="0 0 376.26 358" aria-hidden="true"><use href="images/ville.svg#serveurs"/></svg>
+<div><h2>Vous installez CiteLibre</h2>
+<ul class="links">
 <li><a href="exploitation.html#deployer">Déployer CiteLibre sur Kubernetes</a></li>
 <li><a href="exploitation.html#mots-de-passe">Lire les mots de passe créés</a></li>
 <li><a href="exploitation.html#quotidien">Sauvegarder et mettre à jour</a></li>
 <li><a href="exploitation.html#surveiller">Surveiller le site</a></li>
 <li><a href="exploitation.html#production">Préparer une production</a></li>
-</ul>
+</ul></div>
 </section>
 </div>
-</div></main>
+</div>
+</main>
 <footer><div class="wrap">Les images viennent d'un site de démonstration : les démarches, les textes et les couleurs peuvent être différents dans votre ville.</div></footer>
 </body>
 </html>

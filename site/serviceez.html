@@ -10,28 +10,35 @@
 <link rel="alternate" hreflang="en" href="en/serviceez.html">
 <script src="mode.js"></script>
 <link rel="stylesheet" href="guide.css">
+<script src="nav.js" defer></script>
 </head>
-<body>
+<body class="form">
 <a class="skip" href="#contenu">Aller au contenu</a>
-<header>
-<div class="top"><div class="wrap">
+<header class="top"><div class="wrap">
 <a href="index.html"><img class="logo-light" src="images/logo-pack-dark.min.svg" alt="CiteLibre, accueil de l'aide"><img class="logo-dark" src="images/logo-pack-light.min.svg" alt="CiteLibre, accueil de l'aide"></a>
 <nav aria-label="Pages de l'aide">
 <a href="index.html">Accueil</a>
 <a href="rendezvous.html">Rendez-vous</a>
 <a href="participez.html">Signalements</a>
-<a href="serviceez.html" aria-current=page>Démarches</a>
+<a href="serviceez.html" aria-current="page">Démarches</a>
 <a href="compte.html">Compte</a>
 <a href="agents.html">Espace agent</a>
 </nav>
-<div class="tools"><a class="lang" href="en/serviceez.html" hreflang="en" lang="en" title="Read this page in English">EN</a></div>
-</div></div>
+<div class="tools"><div class="switch" role="group" aria-label="Langue"><span aria-current="true">FR</span><a class="lang" href="en/serviceez.html" hreflang="en" lang="en" title="Read this page in English">EN</a></div></div>
+</div></header>
+<main id="contenu">
 <div class="band"><div class="wrap">
-<h1>Faire une démarche en ligne</h1>
-<p>Demande, inscription, déclaration : remplissez le formulaire à votre rythme, étape par étape.</p>
+<div><h1>Faire une démarche en ligne</h1>
+<p>Demande, inscription, déclaration : remplissez le formulaire à votre rythme, étape par étape.</p></div>
+<svg viewBox="0 0 376.26 356" aria-hidden="true"><use href="images/ville.svg#guichet"/></svg>
 </div></div>
-</header>
-<main id="contenu"><div class="wrap">
+<div class="wrap page">
+<aside class="outline"><nav aria-label="Sur cette page"><details open><summary>Sur cette page</summary>
+<ul>
+<li><a href="#demarche">Remplir une démarche</a></li>
+<li><a href="#questions">Questions fréquentes</a></li>
+</ul></details></nav></aside>
+<div class="content">
 <section id="demarche">
 <h2>Remplir une démarche</h2>
 <p>Chaque ville crée ses propres démarches. Elles se déroulent toutes de la même façon.</p>
@@ -55,7 +62,9 @@
 <details><summary>La démarche n'est plus disponible</summary><p>Certaines démarches ne sont ouvertes que pendant une période. Le message affiché indique ce que la ville a prévu.</p></details>
 <details><summary>On me demande de me connecter</summary><p>La ville a réservé cette démarche aux personnes qui ont un compte. <a href="compte.html#connecter">Voir comment se connecter</a> ou <a href="compte.html#creer">créer un compte</a>.</p></details>
 </section>
-</div></main>
+</div>
+</div>
+</main>
 <footer><div class="wrap">Les images viennent d'un site de démonstration : les démarches, les textes et les couleurs peuvent être différents dans votre ville.</div></footer>
 </body>
 </html>

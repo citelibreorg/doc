@@ -10,29 +10,36 @@
 <link rel="alternate" hreflang="en" href="en/participez.html">
 <script src="mode.js"></script>
 <link rel="stylesheet" href="guide.css">
+<script src="nav.js" defer></script>
 </head>
-<body>
+<body class="rue">
 <a class="skip" href="#contenu">Aller au contenu</a>
-<header>
-<div class="top"><div class="wrap">
+<header class="top"><div class="wrap">
 <a href="index.html"><img class="logo-light" src="images/logo-pack-dark.min.svg" alt="CiteLibre, accueil de l'aide"><img class="logo-dark" src="images/logo-pack-light.min.svg" alt="CiteLibre, accueil de l'aide"></a>
 <nav aria-label="Pages de l'aide">
 <a href="index.html">Accueil</a>
 <a href="rendezvous.html">Rendez-vous</a>
-<a href="participez.html" aria-current=page>Signalements</a>
+<a href="participez.html" aria-current="page">Signalements</a>
 <a href="serviceez.html">Démarches</a>
 <a href="compte.html">Compte</a>
 <a href="agents.html">Espace agent</a>
 </nav>
-<div class="tools"><a class="lang" href="en/participez.html" hreflang="en" lang="en" title="Read this page in English">EN</a></div>
-</div></div>
+<div class="tools"><div class="switch" role="group" aria-label="Langue"><span aria-current="true">FR</span><a class="lang" href="en/participez.html" hreflang="en" lang="en" title="Read this page in English">EN</a></div></div>
+</div></header>
+<main id="contenu">
 <div class="band"><div class="wrap">
-<h1>Signaler un problème dans la rue</h1>
-<p>Dépôt sauvage, trottoir abîmé, équipement cassé : montrez l'endroit sur la carte, la ville s'en occupe.</p>
+<div><h1>Signaler un problème dans la rue</h1>
+<p>Dépôt sauvage, trottoir abîmé, équipement cassé : montrez l'endroit sur la carte, la ville s'en occupe.</p></div>
+<svg viewBox="0 0 376.26 269.2" aria-hidden="true"><use href="images/ville.svg#rue"/></svg>
 </div></div>
-</header>
-<main id="contenu"><div class="wrap">
-<ul class="toc"><li><a href="#compte">Se connecter</a></li><li><a href="#signaler">Faire un signalement</a></li><li><a href="#questions">Questions fréquentes</a></li></ul>
+<div class="wrap page">
+<aside class="outline"><nav aria-label="Sur cette page"><details open><summary>Sur cette page</summary>
+<ul>
+<li><a href="#compte">Se connecter</a></li>
+<li><a href="#signaler">Faire un signalement</a></li>
+<li><a href="#questions">Questions fréquentes</a></li>
+</ul></details></nav></aside>
+<div class="content">
 <section id="compte">
 <h2>Se connecter</h2>
 <p>Un signalement demande un compte, pour que la ville puisse vous répondre.</p>
@@ -64,7 +71,9 @@
 <details><summary>Quelqu'un est en danger</summary><p>N'utilisez pas ce service : il n'est pas surveillé en permanence. Appelez les secours.</p></details>
 <details><summary>Je n'arrive pas à me connecter</summary><p>Les solutions sont dans la page <a href="compte.html#questions">Compte</a>.</p></details>
 </section>
-</div></main>
+</div>
+</div>
+</main>
 <footer><div class="wrap">Les images viennent d'un site de démonstration : les démarches, les textes et les couleurs peuvent être différents dans votre ville.</div></footer>
 </body>
 </html>

@@ -10,11 +10,11 @@
 <link rel="alternate" hreflang="en" href="agents.html">
 <script src="../mode.js"></script>
 <link rel="stylesheet" href="../guide.css">
+<script src="../nav.js" defer></script>
 </head>
-<body>
+<body class="staff">
 <a class="skip" href="#contenu">Skip to content</a>
-<header>
-<div class="top"><div class="wrap">
+<header class="top"><div class="wrap">
 <a href="index.html"><img class="logo-light" src="../images/logo-pack-dark.min.svg" alt="CiteLibre, help home page"><img class="logo-dark" src="../images/logo-pack-light.min.svg" alt="CiteLibre, help home page"></a>
 <nav aria-label="Help pages">
 <a href="index.html">Home</a>
@@ -22,17 +22,28 @@
 <a href="participez.html">Reports</a>
 <a href="serviceez.html">Online services</a>
 <a href="compte.html">Account</a>
-<a href="agents.html" aria-current=page>Staff area</a>
+<a href="agents.html" aria-current="page">Staff area</a>
 </nav>
-<div class="tools"><a class="lang" href="../agents.html" hreflang="fr" lang="fr" title="Lire cette page en français">FR</a></div>
-</div></div>
+<div class="tools"><div class="switch" role="group" aria-label="Language"><a class="lang" href="../agents.html" hreflang="fr" lang="fr" title="Lire cette page en français">FR</a><span aria-current="true">EN</span></div></div>
+</div></header>
+<main id="contenu">
 <div class="band"><div class="wrap">
-<h1>Staff area</h1>
-<p>Appointments, reports, online forms: the everyday tasks in the area reserved for the staff.</p>
+<div><h1>Staff area</h1>
+<p>Appointments, reports, online forms: the everyday tasks in the area reserved for the staff.</p></div>
+<svg viewBox="0 0 376.26 354.4" aria-hidden="true"><use href="../images/ville.svg#bureau"/></svg>
 </div></div>
-</header>
-<main id="contenu"><div class="wrap">
-<ul class="toc"><li><a href="#acceder">Open the staff area</a></li><li><a href="#rendezvous">Appointments</a></li><li><a href="#signalements">Reports</a></li><li><a href="#demarche">Online forms</a></li><li><a href="#statistiques">Statistics</a></li><li><a href="#droits">Rights</a></li><li><a href="#creer-agent">Create a staff account</a></li></ul>
+<div class="wrap page">
+<aside class="outline"><nav aria-label="On this page"><details open><summary>On this page</summary>
+<ul>
+<li><a href="#acceder">Open the staff area</a></li>
+<li><a href="#rendezvous">Appointments</a></li>
+<li><a href="#signalements">Reports</a></li>
+<li><a href="#demarche">Online forms</a></li>
+<li><a href="#statistiques">Statistics</a></li>
+<li><a href="#droits">Rights</a></li>
+<li><a href="#creer-agent">Create a staff account</a></li>
+</ul></details></nav></aside>
+<div class="content">
 <section id="acceder">
 <h2>Open the staff area</h2>
 <p>Open the address given by your administrator and sign in. The same sign-in opens the three applications. The menus you see depend on your rights.</p>
@@ -125,7 +136,9 @@
 </ol>
 <p>When someone leaves the city, disable their account in Keycloak with the “Enabled” switch: they can no longer sign in to any application.</p>
 </section>
-</div></main>
+</div>
+</div>
+</main>
 <footer><div class="wrap">The pictures come from a demonstration site: the services, the texts and the colors may be different in your city.</div></footer>
 </body>
 </html>

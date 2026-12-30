@@ -10,29 +10,36 @@
 <link rel="alternate" hreflang="en" href="rendezvous.html">
 <script src="../mode.js"></script>
 <link rel="stylesheet" href="../guide.css">
+<script src="../nav.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#contenu">Skip to content</a>
-<header>
-<div class="top"><div class="wrap">
+<header class="top"><div class="wrap">
 <a href="index.html"><img class="logo-light" src="../images/logo-pack-dark.min.svg" alt="CiteLibre, help home page"><img class="logo-dark" src="../images/logo-pack-light.min.svg" alt="CiteLibre, help home page"></a>
 <nav aria-label="Help pages">
 <a href="index.html">Home</a>
-<a href="rendezvous.html" aria-current=page>Appointments</a>
+<a href="rendezvous.html" aria-current="page">Appointments</a>
 <a href="participez.html">Reports</a>
 <a href="serviceez.html">Online services</a>
 <a href="compte.html">Account</a>
 <a href="agents.html">Staff area</a>
 </nav>
-<div class="tools"><a class="lang" href="../rendezvous.html" hreflang="fr" lang="fr" title="Lire cette page en français">FR</a></div>
-</div></div>
+<div class="tools"><div class="switch" role="group" aria-label="Language"><a class="lang" href="../rendezvous.html" hreflang="fr" lang="fr" title="Lire cette page en français">FR</a><span aria-current="true">EN</span></div></div>
+</div></header>
+<main id="contenu">
 <div class="band"><div class="wrap">
-<h1>Book an appointment</h1>
-<p>Choose a service, a day and a time. You do not need an account, only an email address.</p>
+<div><h1>Book an appointment</h1>
+<p>Choose a service, a day and a time. You do not need an account, only an email address.</p></div>
+<svg viewBox="0 0 376.26 451" aria-hidden="true"><use href="../images/ville.svg#mairie"/></svg>
 </div></div>
-</header>
-<main id="contenu"><div class="wrap">
-<ul class="toc"><li><a href="#prendre">Book an appointment</a></li><li><a href="#annuler">Cancel or change</a></li><li><a href="#questions">Frequently asked questions</a></li></ul>
+<div class="wrap page">
+<aside class="outline"><nav aria-label="On this page"><details open><summary>On this page</summary>
+<ul>
+<li><a href="#prendre">Book an appointment</a></li>
+<li><a href="#annuler">Cancel or change</a></li>
+<li><a href="#questions">Frequently asked questions</a></li>
+</ul></details></nav></aside>
+<div class="content">
 <section id="prendre">
 <h2>Book an appointment</h2>
 <ol class="steps">
@@ -69,7 +76,9 @@
 <details><summary>No day is available</summary><p>Move forward week by week with “Next week”. Slots also become free when other people cancel: come back a little later.</p></details>
 <details><summary>I lost the link to cancel</summary><p>Contact the service with your name and the date of the appointment. A member of staff can cancel it for you.</p></details>
 </section>
-</div></main>
+</div>
+</div>
+</main>
 <footer><div class="wrap">The pictures come from a demonstration site: the services, the texts and the colors may be different in your city.</div></footer>
 </body>
 </html>

@@ -40,9 +40,13 @@ CITELIBRE_DOC_IMAGE=registry.example.org/citelibre/doc:1.0.0 ./scripts/deploy-k8
 
 == Changing the content
 
-Plain HTML pages, no build step: French in `site/`, English in `site/en/`. The header and the footer are repeated in each page. `guide.css` uses the colors and the font of the CiteLibre theme. `mode.js` adds the sun / moon button (system mode by default) and shares the choice of the applications when the documentation is on the same address; without JavaScript the pages follow the device. The FR / EN button next to it is a plain link to the same page in the other language, `mode.js` only keeps the section being read. Nothing is loaded from another site, the Content-Security-Policy of `nginx.conf` forbids it.
+Plain HTML pages, no build step: French in `site/`, English in `site/en/`. The header and the footer are repeated in each page. `guide.css` uses the font of the CiteLibre theme and colors taken from its logo. `mode.js` adds the sun / moon switch (system mode by default) and shares the choice of the applications when the documentation is on the same address; without JavaScript the pages follow the device. `nav.js` adds the rest of the navigation: menu button on small screens, outline that follows the reading, pictures opened over the page, copy button on the commands; without it the pages stay complete. The FR / EN switch next to it holds the current language and a plain link to the same page in the other one, `mode.js` only keeps the section being read. Nothing is loaded from another site, the Content-Security-Policy of `nginx.conf` forbids it.
 
-Both languages have the same file names and the same section ids (`id` attributes, in French): the language button and the links from other sites depend on it. Change both versions together, and add the button and the two `alternate` links to a new page.
+The city of the home page and the place at the top of each page are in `site/images/ville.svg`, drawn by `scripts/ville.py` (Python, nothing to install): change the script and run it, not the picture. Their colors are variables of `guide.css`, which is how the night falls on the city in dark mode. Each service has its color, set by the class of `<body>` (`rue`, `form`, `home`, `staff`, `tech`, none for the appointments) and used for its place, the numbers of the steps and the frame of the pictures.
+
+Each page starts with its outline (`<aside class="outline">`), one link per `<section id="…">`, in the same order: add the link when you add a section. A second level is possible, as in `exploitation.html`.
+
+Both languages have the same file names and the same section ids (`id` attributes, in French): the language switch and the links from other sites depend on it. Change both versions together, and add the switch and the two `alternate` links to a new page.
 
 The labels quoted in the English pages are those of the applications in English. The names given by the city (services, actions, emails) are translated for the pictures only.
 

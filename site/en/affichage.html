@@ -10,11 +10,11 @@
 <link rel="alternate" hreflang="en" href="affichage.html">
 <script src="../mode.js"></script>
 <link rel="stylesheet" href="../guide.css">
+<script src="../nav.js" defer></script>
 </head>
-<body>
+<body class="form">
 <a class="skip" href="#contenu">Skip to content</a>
-<header>
-<div class="top"><div class="wrap">
+<header class="top"><div class="wrap">
 <a href="index.html"><img class="logo-light" src="../images/logo-pack-dark.min.svg" alt="CiteLibre, help home page"><img class="logo-dark" src="../images/logo-pack-light.min.svg" alt="CiteLibre, help home page"></a>
 <nav aria-label="Help pages">
 <a href="index.html">Home</a>
@@ -24,15 +24,21 @@
 <a href="compte.html">Account</a>
 <a href="agents.html">Staff area</a>
 </nav>
-<div class="tools"><a class="lang" href="../affichage.html" hreflang="fr" lang="fr" title="Lire cette page en français">FR</a></div>
-</div></div>
+<div class="tools"><div class="switch" role="group" aria-label="Language"><a class="lang" href="../affichage.html" hreflang="fr" lang="fr" title="Lire cette page en français">FR</a><span aria-current="true">EN</span></div></div>
+</div></header>
+<main id="contenu">
 <div class="band"><div class="wrap">
-<h1>Display and language</h1>
-<p>Choose the display that is most comfortable for your eyes, and your language.</p>
+<div><h1>Display and language</h1>
+<p>Choose the display that is most comfortable for your eyes, and your language.</p></div>
+<svg viewBox="0 0 376.26 246" aria-hidden="true"><use href="../images/ville.svg#reglage"/></svg>
 </div></div>
-</header>
-<main id="contenu"><div class="wrap">
-<ul class="toc"><li><a href="#affichage">Light or dark mode</a></li><li><a href="#langue">Language</a></li></ul>
+<div class="wrap page">
+<aside class="outline"><nav aria-label="On this page"><details open><summary>On this page</summary>
+<ul>
+<li><a href="#affichage">Light or dark mode</a></li>
+<li><a href="#langue">Language</a></li>
+</ul></details></nav></aside>
+<div class="content">
 <section id="affichage">
 <h2>Switch to light or dark mode</h2>
 <ol class="steps">
@@ -51,7 +57,9 @@
 <p>The translation may contain mistakes, and its wording may differ slightly from this help. If in doubt, the original text prevails. Your city may offer other languages, or none.</p>
 <p>This help exists in English and in French. To switch from one to the other, click “FR” or “EN”, at the top of the page.</p>
 </section>
-</div></main>
+</div>
+</div>
+</main>
 <footer><div class="wrap">The pictures come from a demonstration site: the services, the texts and the colors may be different in your city.</div></footer>
 </body>
 </html>

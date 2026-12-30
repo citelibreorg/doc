@@ -10,11 +10,11 @@
 <link rel="alternate" hreflang="en" href="en/affichage.html">
 <script src="mode.js"></script>
 <link rel="stylesheet" href="guide.css">
+<script src="nav.js" defer></script>
 </head>
-<body>
+<body class="form">
 <a class="skip" href="#contenu">Aller au contenu</a>
-<header>
-<div class="top"><div class="wrap">
+<header class="top"><div class="wrap">
 <a href="index.html"><img class="logo-light" src="images/logo-pack-dark.min.svg" alt="CiteLibre, accueil de l'aide"><img class="logo-dark" src="images/logo-pack-light.min.svg" alt="CiteLibre, accueil de l'aide"></a>
 <nav aria-label="Pages de l'aide">
 <a href="index.html">Accueil</a>
@@ -24,15 +24,21 @@
 <a href="compte.html">Compte</a>
 <a href="agents.html">Espace agent</a>
 </nav>
-<div class="tools"><a class="lang" href="en/affichage.html" hreflang="en" lang="en" title="Read this page in English">EN</a></div>
-</div></div>
+<div class="tools"><div class="switch" role="group" aria-label="Langue"><span aria-current="true">FR</span><a class="lang" href="en/affichage.html" hreflang="en" lang="en" title="Read this page in English">EN</a></div></div>
+</div></header>
+<main id="contenu">
 <div class="band"><div class="wrap">
-<h1>Affichage et langue</h1>
-<p>Choisissez l'affichage le plus confortable pour vos yeux, et votre langue.</p>
+<div><h1>Affichage et langue</h1>
+<p>Choisissez l'affichage le plus confortable pour vos yeux, et votre langue.</p></div>
+<svg viewBox="0 0 376.26 246" aria-hidden="true"><use href="images/ville.svg#reglage"/></svg>
 </div></div>
-</header>
-<main id="contenu"><div class="wrap">
-<ul class="toc"><li><a href="#affichage">Mode clair ou sombre</a></li><li><a href="#langue">Langue</a></li></ul>
+<div class="wrap page">
+<aside class="outline"><nav aria-label="Sur cette page"><details open><summary>Sur cette page</summary>
+<ul>
+<li><a href="#affichage">Mode clair ou sombre</a></li>
+<li><a href="#langue">Langue</a></li>
+</ul></details></nav></aside>
+<div class="content">
 <section id="affichage">
 <h2>Passer en mode clair ou sombre</h2>
 <ol class="steps">
@@ -51,7 +57,9 @@
 <p>La traduction peut contenir des erreurs : en cas de doute, le texte d'origine fait foi. Votre ville peut proposer d'autres langues, ou aucune.</p>
 <p>Cette aide existe en français et en anglais. Pour passer de l'une à l'autre, cliquez sur « EN » ou « FR », en haut de la page.</p>
 </section>
-</div></main>
+</div>
+</div>
+</main>
 <footer><div class="wrap">Les images viennent d'un site de démonstration : les démarches, les textes et les couleurs peuvent être différents dans votre ville.</div></footer>
 </body>
 </html>

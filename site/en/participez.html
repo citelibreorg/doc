@@ -10,29 +10,36 @@
 <link rel="alternate" hreflang="en" href="participez.html">
 <script src="../mode.js"></script>
 <link rel="stylesheet" href="../guide.css">
+<script src="../nav.js" defer></script>
 </head>
-<body>
+<body class="rue">
 <a class="skip" href="#contenu">Skip to content</a>
-<header>
-<div class="top"><div class="wrap">
+<header class="top"><div class="wrap">
 <a href="index.html"><img class="logo-light" src="../images/logo-pack-dark.min.svg" alt="CiteLibre, help home page"><img class="logo-dark" src="../images/logo-pack-light.min.svg" alt="CiteLibre, help home page"></a>
 <nav aria-label="Help pages">
 <a href="index.html">Home</a>
 <a href="rendezvous.html">Appointments</a>
-<a href="participez.html" aria-current=page>Reports</a>
+<a href="participez.html" aria-current="page">Reports</a>
 <a href="serviceez.html">Online services</a>
 <a href="compte.html">Account</a>
 <a href="agents.html">Staff area</a>
 </nav>
-<div class="tools"><a class="lang" href="../participez.html" hreflang="fr" lang="fr" title="Lire cette page en français">FR</a></div>
-</div></div>
+<div class="tools"><div class="switch" role="group" aria-label="Language"><a class="lang" href="../participez.html" hreflang="fr" lang="fr" title="Lire cette page en français">FR</a><span aria-current="true">EN</span></div></div>
+</div></header>
+<main id="contenu">
 <div class="band"><div class="wrap">
-<h1>Report a problem in the street</h1>
-<p>Dumped rubbish, damaged pavement, broken equipment: show the place on the map, the city takes care of it.</p>
+<div><h1>Report a problem in the street</h1>
+<p>Dumped rubbish, damaged pavement, broken equipment: show the place on the map, the city takes care of it.</p></div>
+<svg viewBox="0 0 376.26 269.2" aria-hidden="true"><use href="../images/ville.svg#rue"/></svg>
 </div></div>
-</header>
-<main id="contenu"><div class="wrap">
-<ul class="toc"><li><a href="#compte">Sign in</a></li><li><a href="#signaler">Make a report</a></li><li><a href="#questions">Frequently asked questions</a></li></ul>
+<div class="wrap page">
+<aside class="outline"><nav aria-label="On this page"><details open><summary>On this page</summary>
+<ul>
+<li><a href="#compte">Sign in</a></li>
+<li><a href="#signaler">Make a report</a></li>
+<li><a href="#questions">Frequently asked questions</a></li>
+</ul></details></nav></aside>
+<div class="content">
 <section id="compte">
 <h2>Sign in</h2>
 <p>A report requires an account, so that the city can answer you.</p>
@@ -64,7 +71,9 @@
 <details><summary>Someone is in danger</summary><p>Do not use this service: it is not watched at all times. Call the emergency services.</p></details>
 <details><summary>I cannot sign in</summary><p>The solutions are on the <a href="compte.html#questions">Account</a> page.</p></details>
 </section>
-</div></main>
+</div>
+</div>
+</main>
 <footer><div class="wrap">The pictures come from a demonstration site: the services, the texts and the colors may be different in your city.</div></footer>
 </body>
 </html>
